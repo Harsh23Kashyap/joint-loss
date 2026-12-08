@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "hand_cases": 7,
+  "invalid_parameter_sets": 7,
+  "invalid_method_calls_rejected": 21,
+  "numerical_mutants_detected": 6,
+  "independent_family_contexts_checked": 360,
+  "same_environment_replay": "dense study and summary byte-identical; native adapter byte-identical; original outputs preserved",
+  "seconds": 3.6412789579990203
+}

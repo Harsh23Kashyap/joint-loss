@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "cases": 2700,
+  "exact_rational_states": 45000,
+  "scalar_fields_checked": 1816200,
+  "native_observables_checked": 67500,
+  "max_dense_vs_rational_difference": 1.7763568394002505e-15,
+  "max_native_vs_rational_difference": 4.440892098500626e-16,
+  "paired_counts_independently_match": true,
+  "seconds": 10.188352875004057,
+  "oracle": "Exact rational block partial-trace dynamics; no scorer imports; native PPVM backward operator coefficients evaluated on exact initial-state observables"
+}

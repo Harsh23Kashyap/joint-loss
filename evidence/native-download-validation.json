@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "json_case": 250,
+  "method": "sector-aware",
+  "stage": 1,
+  "observable": "II",
+  "full_record_and_case_match": true,
+  "csv_case": 1747,
+  "csv_rows": 1,
+  "all_source_hash_fields_match": true,
+  "files": [
+    {
+      "name": "joint-loss-case-250-sector-aware-stage-1.json",
+      "bytes": 17054,
+      "sha256": "efff4d20c60e9c790c2c0224d9f6eb645da0966f98a757b92d82f87862ad0809"
+    },
+    {
+      "name": "joint-loss-filtered.csv",
+      "bytes": 160,
+      "sha256": "4819fc6e7e22654dcb95590f75f40c87b587309e2faaa8da942ca5667dace664"
+    }
+  ]
+}

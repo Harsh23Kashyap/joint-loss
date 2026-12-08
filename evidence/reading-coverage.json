@@ -1,0 +1,90 @@
+{
+  "at": "2026-12-08T06:49:47.482364+00:00",
+  "paper": "PPVM: A Circuit Simulation Framework for Digital Twins of Quantum Processors",
+  "version": "arXiv:2610.18225v1",
+  "url": "https://arxiv.org/pdf/2610.18225v1",
+  "sha256": "41a72f0a986cdbd4216d047b9523e4b633ffeaeed6ede5c173c47b8bbe8c97d9",
+  "physical_pages": 20,
+  "text_lines": 1248,
+  "text_ranges_read": [
+    [
+      1,
+      1248
+    ]
+  ],
+  "all_text_read": true,
+  "all_renders_seen": true,
+  "rendered_pages": 20,
+  "actual_page_renders_seen": [
+    [
+      1,
+      20
+    ]
+  ],
+  "figures_read": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "tables_read": [
+    1
+  ],
+  "equations_read": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36
+  ],
+  "appendices_read": [
+    "A",
+    "B.1",
+    "B.2",
+    "B.3"
+  ],
+  "pdf_warnings": "Poppler reported malformed strings/font warnings; text extraction and all20page renders completed successfully; warnings retained in analysis/ppvm-visual/render-log.txt",
+  "upstream_head": "6ced520869f2c80cf9053602e39b40409d331f42",
+  "upstream_executed": true,
+  "study_designed": true,
+  "execution_scope": "Native pinned PauliSum loss/reset APIs only; 67500 final observables independently checked",
+  "study_cases": 2700,
+  "validation": "analysis/independent-validation.json",
+  "controls": "analysis/controls.json",
+  "updated_at": "2026-12-08T07:04:55.513003+00:00"
+}
