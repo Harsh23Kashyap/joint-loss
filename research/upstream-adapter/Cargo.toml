@@ -1,0 +1,10 @@
+[package]
+name = "loss-channel-adapter"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+ppvm-pauli-sum = { git = "https://github.com/QuEraComputing/ppvm", rev = "6ced520869f2c80cf9053602e39b40409d331f42", default-features = false, features = ["indexmap"] }
+fxhash = "0.2.1"
+serde_json = "1.0"

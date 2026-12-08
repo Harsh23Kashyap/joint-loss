@@ -1,0 +1,84 @@
+{
+  "cases": 2700,
+  "methods": [
+    "correlated",
+    "uniform-independent",
+    "sector-aware"
+  ],
+  "observable_order": [
+    "II",
+    "IX",
+    "IY",
+    "IZ",
+    "IL",
+    "XI",
+    "XX",
+    "XY",
+    "XZ",
+    "XL",
+    "YI",
+    "YX",
+    "YY",
+    "YZ",
+    "YL",
+    "ZI",
+    "ZX",
+    "ZY",
+    "ZZ",
+    "ZL",
+    "LI",
+    "LX",
+    "LY",
+    "LZ",
+    "LL"
+  ],
+  "sector_order": [
+    "QQ",
+    "LQ",
+    "QL",
+    "LL"
+  ],
+  "paired_sector_aware_vs_uniform": {
+    "max_marginal_error": {
+      "lower": 716,
+      "tie": 1606,
+      "higher": 378
+    },
+    "max_joint_loss_error": {
+      "lower": 820,
+      "tie": 1614,
+      "higher": 266
+    },
+    "max_observable_error": {
+      "lower": 747,
+      "tie": 1684,
+      "higher": 269
+    }
+  },
+  "cases_with_error_above_1e_11": {
+    "uniform-independent": {
+      "max_marginal_error": 926,
+      "max_joint_loss_error": 2014,
+      "max_observable_error": 2014
+    },
+    "sector-aware": {
+      "max_marginal_error": 644,
+      "max_joint_loss_error": 1656,
+      "max_observable_error": 1656
+    }
+  },
+  "max_errors": {
+    "uniform-independent": {
+      "max_marginal_error": 0.9375000000000004,
+      "max_joint_loss_error": 0.9375000000000004,
+      "max_observable_error": 0.9994239999999996
+    },
+    "sector-aware": {
+      "max_marginal_error": 0.12805120000000014,
+      "max_joint_loss_error": 0.49793023999999997,
+      "max_observable_error": 1.4795161599999997
+    }
+  },
+  "cohort_sha256": "6ca32b70d104d87abf292bc243d0682c7c7f8d00e50f70855fc138997d0b59dc",
+  "study_sha256": "51a773dabfb2fc6091184db7a53e81da17edba0c12c2dc38414bd6f95e7c6380"
+}
