@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-08T06:51:28.323404+00:00",
+  "cases": 2700,
+  "parameter_triples": 30,
+  "initial_states": 10,
+  "cohort_sha256": "6ca32b70d104d87abf292bc243d0682c7c7f8d00e50f70855fc138997d0b59dc",
+  "protocol_sha256": "7caeb12bfbabc30aeaa9846306b0815ea25fe0710ac2bb66ae7455ceabc43959",
+  "source_sha256": "41a72f0a986cdbd4216d047b9523e4b633ffeaeed6ede5c173c47b8bbe8c97d9",
+  "upstream_head": "6ced520869f2c80cf9053602e39b40409d331f42",
+  "outcomes_examined": false
+}
